@@ -53,13 +53,13 @@ A través de este análisis se busca:
 
 **Librerías y tecnologias principales:**  
 
-✅ Pandas, Numpy
-✅ Matplotlib, Seaborn
-✅ sklearn.preprocessing
-✅ sklearn.compose
-✅ sklearn.model_selection
-✅ sklearn.ensemble
-✅ sklearn.metrics
+-✅ Pandas, Numpy
+-✅ Matplotlib, Seaborn
+-✅ sklearn.preprocessing
+-✅ sklearn.compose
+-✅ sklearn.model_selection
+-✅ sklearn.ensemble
+-✅ sklearn.metrics
 
 
 ## ▶️ Cómo Ejecutar el Proyecto  
