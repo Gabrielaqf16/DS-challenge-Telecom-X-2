@@ -1,8 +1,8 @@
 # DS-challenge-Telecom-X-2
-# 📊 Predicción de Tasa de Cancelación de Clientes en Telecom X  
+# 📊 Predicción de Tasa de Cancelación / Evasión de Clientes en Telecom X  
 
 ## 🎯 Objetivo del Proyecto  
-El propósito de este proyecto es **predecir la cancelación (churn) de clientes** en Telecom X, una empresa ficticia del sector de las telecomunicaciones.  
+El propósito de este proyecto es **predecir la cancelación (churn) de clientes** o **prediciendo la evasión de clientes** en Telecom X, una empresa ficticia del sector de las telecomunicaciones.  
 A través de este análisis se busca:  
 - Identificar **patrones de comportamiento** en los clientes que cancelan el servicio.  
 - Evaluar las **variables más influyentes** en la predicción de cancelación.  
