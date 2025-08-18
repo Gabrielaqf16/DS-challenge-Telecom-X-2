@@ -67,6 +67,9 @@ A través de este análisis se busca:
 
 ## ▶️ Cómo Ejecutar el Proyecto  
 
-1. Clona este repositorio en tu equipo local o en Google Colab:  
-   ```bash
-   git clone https://github.com/tu_usuario/TelecomX_Churn.git
+- Clona este repositorio en tu equipo local o en Google Colab:
+  https://github.com/Gabrielaqf16/DS-challenge-Telecom-X-2
+- Abre el archivo "Telecom_X_Parte_2.ipynb" en Google Colab o Jupyter Notebook.
+- Sube el archivo "datos_normalizados_telecomX.csv"
+- Ejecuta las celdas de manera secuencial para reproducir el flujo del análisis y visualizar los resultados completos en cada etapa.
+
