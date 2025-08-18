@@ -1,33 +1,12 @@
 # DS-challenge-Telecom-X-2
-# 📊 Predicción de Cancelación de Clientes en Telecom X  
+# 📊 Predicción de Tasa de Cancelación de Clientes en Telecom X  
 
 ## 🎯 Objetivo del Proyecto  
 El propósito de este proyecto es **predecir la cancelación (churn) de clientes** en Telecom X, una empresa ficticia del sector de las telecomunicaciones.  
-
 A través de este análisis se busca:  
 - Identificar **patrones de comportamiento** en los clientes que cancelan el servicio.  
 - Evaluar las **variables más influyentes** en la predicción de cancelación.  
 - Entrenar y comparar **modelos de machine learning** para determinar el más adecuado.  
-
----
-
-## 🛠️ Herramientas y Librerías Utilizadas  
-
-**Lenguaje:** Python 3  
-**Entornos recomendados:** Google Colab o Jupyter Notebook  
-
-**Librerías principales:**  
-- `pandas`  
-- `numpy`  
-- `matplotlib`  
-- `seaborn`  
-- `scikit-learn`  
-- `imbalanced-learn`  
-
-**Asistencia en el desarrollo:**  
-ChatGPT (OpenAI), utilizado como apoyo en la **estructuración, explicación y optimización** del proyecto.  
-
----
 
 ## 📂 Estructura del Proyecto  
 
@@ -58,8 +37,6 @@ ChatGPT (OpenAI), utilizado como apoyo en la **estructuración, explicación y o
    - Análisis de importancia de variables.  
    - Identificación de los factores que más influyen en el churn.  
 
----
-
 ## 📈 Resultados Principales  
 
 - Los modelos mostraron un **buen equilibrio entre precisión y recall**, siendo **Random Forest con SMOTE** el que obtuvo mejor desempeño en la detección de clientes que cancelan.  
@@ -69,16 +46,21 @@ ChatGPT (OpenAI), utilizado como apoyo en la **estructuración, explicación y o
   - **Gasto total (Charges.Total)**  
 - El uso de **SMOTE** mejoró el recall en comparación con modelos entrenados en datos desbalanceados.  
 
----
+## 🛠️ Herramientas y Librerías Utilizadas  
 
-## 🚀 Próximos Pasos  
+**Lenguaje:** ✅ Python 
+**Entornos recomendados:** Google Colab o Jupyter Notebook  
 
-- Evaluar métricas adicionales: **ROC-AUC** y **PR-AUC**.  
-- Probar modelos adicionales (ej. **KNN, XGBoost**).  
-- Implementar **optimización de hiperparámetros** con `GridSearchCV` o `RandomizedSearchCV`.  
-- Considerar técnicas de **feature selection** para reducir dimensionalidad.  
+**Librerías y tecnologias principales:**  
 
----
+✅ Pandas, Numpy
+✅ Matplotlib, Seaborn
+✅ sklearn.preprocessing
+✅ sklearn.compose
+✅ sklearn.model_selection
+✅ sklearn.ensemble
+✅ sklearn.metrics
+
 
 ## ▶️ Cómo Ejecutar el Proyecto  
 
