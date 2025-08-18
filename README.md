@@ -48,18 +48,24 @@ A través de este análisis se busca:
 
 ## 🛠️ Herramientas y Librerías Utilizadas  
 
-**Lenguaje:** ✅ Python 
-**Entornos recomendados:** Google Colab o Jupyter Notebook  
+**Lenguaje:**  
+- ✅ Python  
 
-**Librerías y tecnologias principales:**  
+**Entornos recomendados:**  
+- ✅ Google Colab  
+- ✅ Jupyter Notebook  
 
--✅ Pandas, Numpy
--✅ Matplotlib, Seaborn
--✅ sklearn.preprocessing
--✅ sklearn.compose
--✅ sklearn.model_selection
--✅ sklearn.ensemble
--✅ sklearn.metrics
+**Librerías y tecnologías principales:**  
+- ✅ Pandas  
+- ✅ Numpy  
+- ✅ Matplotlib  
+- ✅ Seaborn  
+- ✅ sklearn.preprocessing  
+- ✅ sklearn.compose  
+- ✅ sklearn.model_selection  
+- ✅ sklearn.ensemble  
+- ✅ sklearn.metrics  
+
 
 
 ## ▶️ Cómo Ejecutar el Proyecto  
