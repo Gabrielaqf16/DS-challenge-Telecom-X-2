@@ -39,12 +39,9 @@ A través de este análisis se busca:
 
 ## 📈 Resultados Principales  
 
-- Los modelos mostraron un **buen equilibrio entre precisión y recall**, siendo **Random Forest con SMOTE** el que obtuvo mejor desempeño en la detección de clientes que cancelan.  
-- Las variables más influyentes fueron:  
-  - **Tipo de contrato**  
-  - **Servicios adicionales** (fibra óptica, streaming, telefonía)  
-  - **Gasto total (Charges.Total)**  
-- El uso de **SMOTE** mejoró el recall en comparación con modelos entrenados en datos desbalanceados.  
+- El Random Forest balanceado con SMOTE demostró mayor capacidad para identificar tanto los factores de riesgo (contrato mensual, fibra óptica, cargos altos) como los de retención (antigüedad, servicios adicionales).
+- La Regresión Logística aporta valor explicativo, confirmando relaciones direccionales claras entre las variables y el churn, aunque con menor amplitud.
+- En conjunto, Random Forest resulta más adecuado para la predicción operativa, mientras que la Regresión Logística es útil para análisis estratégico.
 
 ## 🛠️ Herramientas y Librerías Utilizadas  
 
