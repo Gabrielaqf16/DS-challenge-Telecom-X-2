@@ -63,8 +63,6 @@ A través de este análisis se busca:
 - ✅ sklearn.ensemble  
 - ✅ sklearn.metrics  
 
-
-
 ## ▶️ Cómo Ejecutar el Proyecto  
 
 - Clona este repositorio en tu equipo local o en Google Colab:
@@ -73,3 +71,5 @@ A través de este análisis se busca:
 - Sube el archivo "datos_normalizados_telecomX.csv"
 - Ejecuta las celdas de manera secuencial para reproducir el flujo del análisis y visualizar los resultados completos en cada etapa.
 
+## ✍️ Autor
+Gabriela Quispe Farfán -- [gabrielaqf16](https://github.com/gabrielaqf16)
